@@ -20,7 +20,7 @@
   ],
   "email_domain": "@stu.pku.edu.cn",
   "homepage": "https://hopesailor.github.io/",
-  "citedby": 152,
+  "citedby": 155,
   "publications": {
     "wtcf_r4AAAAJ:d1gkVwhDpl0C": {
       "container_type": "Publication",
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "wtcf_r4AAAAJ:d1gkVwhDpl0C",
-      "num_citations": 98,
+      "num_citations": 99,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7821120887167205008",
       "cites_id": [
         "7821120887167205008"
@@ -61,7 +61,7 @@
       },
       "filled": false,
       "author_pub_id": "wtcf_r4AAAAJ:9yKSN-GCB0IC",
-      "num_citations": 10,
+      "num_citations": 11,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1387993870554687341",
       "cites_id": [
         "1387993870554687341"
@@ -106,7 +106,7 @@
       },
       "filled": false,
       "author_pub_id": "wtcf_r4AAAAJ:UeHWp8X0CEIC",
-      "num_citations": 2,
+      "num_citations": 3,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3998411094187101430",
       "cites_id": [
         "3998411094187101430"
@@ -146,7 +146,7 @@
       "num_citations": 3
     }
   },
-  "citedby5y": 152,
+  "citedby5y": 155,
   "hindex": 4,
   "hindex5y": 4,
   "i10index": 3,
@@ -154,7 +154,7 @@
   "cites_per_year": {
     "2024": 3,
     "2025": 39,
-    "2026": 102
+    "2026": 104
   },
-  "updated": "2026-12-02T18:43:42.263101+00:00"
+  "updated": "2026-12-03T22:27:10.397734+00:00"
 }
