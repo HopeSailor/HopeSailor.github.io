@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "wtcf_r4AAAAJ:d1gkVwhDpl0C",
-      "num_citations": 101,
+      "num_citations": 100,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7821120887167205008",
       "cites_id": [
         "7821120887167205008"
@@ -106,7 +106,7 @@
       },
       "filled": false,
       "author_pub_id": "wtcf_r4AAAAJ:UeHWp8X0CEIC",
-      "num_citations": 3,
+      "num_citations": 4,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3998411094187101430",
       "cites_id": [
         "3998411094187101430"
@@ -156,5 +156,5 @@
     "2025": 38,
     "2026": 107
   },
-  "updated": "2026-12-07T04:48:31.799959+00:00"
+  "updated": "2026-12-08T08:46:06.958608+00:00"
 }
