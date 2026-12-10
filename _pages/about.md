@@ -84,7 +84,7 @@ My research interests include **digital narratives**, **information science**, *
 - Wensheng Huang, Runtong Zhang<sup>\*</sup>, **Xiaochen Wang**, Butian Zhao. [Beyond reviews: Operating-environment cues and consumer decision making on digital service platforms](https://doi.org/10.1016/j.jretconser.2026.105010). *Journal of Retailing and Consumer Services*, 2027, 94: 105010.
 - Shijie Ning, Xiaomin Zhu<sup>\*</sup>, Zhizheng Sun, **Xiaochen Wang**, Runtong Zhang. [Multiscale dilated attention convolutional neural network for remaining useful life prediction of rolling bearings in noisy environments](https://doi.org/10.1088/1361-6501/ae41d6). *Measurement Science and Technology*, 2026, 37(6): 066107.
 -  Butian Zhao, Xuehao Zhang, Minyu Chen, Ruojia Wang, Tian Tian, Zhanfeng Yan, **Xiaochen Wang**, Fengying Guo<sup>\*</sup>. [A novel approach for recommending doctors in online health communities based on the coordination of deep learning and reinforcement learning](https://doi.org/10.1016/j.dss.2026.114656). *Decision Support Systems*, 2026, 205: 114656.
-- **王笑辰**, 李世娟, 黄文胜, 赵红梅, 张润彤<sup>\*</sup>. [融合先验知识与多源异构数据的临床误诊风险预测与特征识别研究](https://link.cnki.net/urlid/10.1478.g2.20260113.1308.002). *数据分析与知识发现*, **待刊印**.
+- **王笑辰**, 李世娟, 黄文胜, 赵红梅, 张润彤<sup>\*</sup>. [融合先验知识与多源异构数据的临床误诊风险预测与特征识别研究](https://doi.org/10.11925/infotech.2096-3467.2025.0749). *数据分析与知识发现*, 2026, 10(10): 143-155.
 - 李世娟, **王笑辰**, 王雨格, 乔杉<sup>\*</sup>. [分级阅读的历史逻辑、本土特质与实践路径](https://link.cnki.net/doi/10.13530/j.cnki.jlis.2026004). *中国图书馆学报*, 2026, 52(1): 57-78.
 
 ## 🔹 Conference Papers & Presentations
