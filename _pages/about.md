@@ -96,6 +96,7 @@ My research interests include **digital narratives**, **information science**, *
 - Cross-level generalization in digital narratives.
 - Individual exploration and collective creativity on digital platforms.
 - Family reading environments and intergenerational information practices in China.
+- The market for livestream clips.
 
 # 🎖 Honors and Awards
 - *2025.05* Zhixing Scholarship (¥10,000, ~**Top 5** at BJTU)
