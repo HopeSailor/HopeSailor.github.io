@@ -89,7 +89,7 @@ My research interests include **digital narratives**, **information science**, *
 
 ## 🔹 Conference Papers & Presentations
 - **Xiaochen Wang**, Wensheng Huang, Shijuan Li. Visible reading, unequal returns: Caregiver reading practice and child outcomes in Chinese households. *Information Processing & Management Conference 2026 (IP&MC 2026)*, 2026. **Oral Presentation**.
-- Xinpeng Qiu, Yihu Wang, Zhifeng Liu, **Xiaochen Wang**, Jimin Wang. [EGTR-Review: Efficient Evidence-Grounded Scientific Peer Review Generation via Multi-Agent Teacher Distillation](https://openreview.net/forum?id=DSZRLQ8Czm). *Findings of the Association for Computational Linguistics: EMNLP 2026*, **forthcoming**.
+- Xinpeng Qiu, Yihu Wang, Zhifeng Liu, **Xiaochen Wang**, Jimin Wang. [EGTR-Review: Efficient Evidence-Grounded Scientific Peer Review Generation via Multi-Agent Teacher Distillation](https://doi.org/10.18653/2026.findings-emnlp.1722). *Findings of the Association for Computational Linguistics: EMNLP 2026*, 2026, pp. 36828–36856.
 
 
 ## 🔹 Working Papers
