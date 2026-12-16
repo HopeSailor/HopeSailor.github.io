@@ -23,6 +23,7 @@ My research interests include **digital narratives**, **information science**, *
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Our [paper on user engagement with short-form videos](https://doi.org/10.1016/j.dss.2026.114819) is now available online in *Decision Support Systems*.
 - *2026.08*: &nbsp;🎉 Our papers were accepted by *Tourism Management*, *Findings of EMNLP 2026*, and *IP&MC 2026* (oral presentation).
 - *2026.01*: &nbsp;🎉 I facilitated the establishment of the National Reading Practice Base in Quyang County.
 - *2025.05*: &nbsp;🎉 I was awarded the Zhixing Scholarship.
@@ -81,6 +82,7 @@ My research interests include **digital narratives**, **information science**, *
 
 - Wensheng Huang, **Xiaochen Wang**, Qianyao Zhang, Junhui Han, Runtong Zhang<sup>\*</sup>. [Beyond likes and comments: How social proof influences consumer impulse buying on short-form video platforms](https://doi.org/10.1016/j.jretconser.2024.104199). *Journal of Retailing and Consumer Services*, 2025, 84: 104199.
 - Wensheng Huang, **Xiaochen Wang**, Catherine Prentice, Qianyao Zhang, Xiaomin Zhu, Runtong Zhang<sup>\*</sup>. [Caught between data and drama: Exploring symmetrical and asymmetrical effects of information and emotion on e-commerce purchase](https://doi.org/10.1080/0144929X.2026.2641597). *Behaviour & Information Technology*, 2026: 1-16.
+- Wensheng Huang, Runtong Zhang<sup>\*</sup>, **Xiaochen Wang**. [Multimodal semantic relations and user engagement in short-form videos: Evidence from Douyin](https://doi.org/10.1016/j.dss.2026.114819). *Decision Support Systems*, 2027, 213: 114819.
 - Wensheng Huang, Runtong Zhang<sup>\*</sup>, **Xiaochen Wang**, Butian Zhao. [Beyond reviews: Operating-environment cues and consumer decision making on digital service platforms](https://doi.org/10.1016/j.jretconser.2026.105010). *Journal of Retailing and Consumer Services*, 2027, 94: 105010.
 - Shijie Ning, Xiaomin Zhu<sup>\*</sup>, Zhizheng Sun, **Xiaochen Wang**, Runtong Zhang. [Multiscale dilated attention convolutional neural network for remaining useful life prediction of rolling bearings in noisy environments](https://doi.org/10.1088/1361-6501/ae41d6). *Measurement Science and Technology*, 2026, 37(6): 066107.
 -  Butian Zhao, Xuehao Zhang, Minyu Chen, Ruojia Wang, Tian Tian, Zhanfeng Yan, **Xiaochen Wang**, Fengying Guo<sup>\*</sup>. [A novel approach for recommending doctors in online health communities based on the coordination of deep learning and reinforcement learning](https://doi.org/10.1016/j.dss.2026.114656). *Decision Support Systems*, 2026, 205: 114656.
