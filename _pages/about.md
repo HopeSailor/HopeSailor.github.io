@@ -23,7 +23,7 @@ My research interests include **digital narratives**, **information science**, *
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉 Our [paper on user engagement with short-form videos](https://doi.org/10.1016/j.dss.2026.114819) is now available online in *Decision Support Systems*.
+- *2026.12*: &nbsp;🎉 Our paper on user engagement with short-form videos is now available online in *Decision Support Systems*.
 - *2026.08*: &nbsp;🎉 Our papers were accepted by *Tourism Management*, *Findings of EMNLP 2026*, and *IP&MC 2026* (oral presentation).
 - *2026.01*: &nbsp;🎉 I facilitated the establishment of the National Reading Practice Base in Quyang County.
 - *2025.05*: &nbsp;🎉 I was awarded the Zhixing Scholarship.
