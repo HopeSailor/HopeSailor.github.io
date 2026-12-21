@@ -20,7 +20,7 @@
   ],
   "email_domain": "@stu.pku.edu.cn",
   "homepage": "https://hopesailor.github.io/",
-  "citedby": 162,
+  "citedby": 163,
   "publications": {
     "wtcf_r4AAAAJ:d1gkVwhDpl0C": {
       "container_type": "Publication",
@@ -31,7 +31,7 @@
       },
       "filled": false,
       "author_pub_id": "wtcf_r4AAAAJ:d1gkVwhDpl0C",
-      "num_citations": 103,
+      "num_citations": 104,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7821120887167205008",
       "cites_id": [
         "7821120887167205008"
@@ -146,15 +146,15 @@
       "num_citations": 3
     }
   },
-  "citedby5y": 162,
+  "citedby5y": 163,
   "hindex": 4,
   "hindex5y": 4,
   "i10index": 3,
   "i10index5y": 3,
   "cites_per_year": {
     "2024": 3,
-    "2025": 35,
+    "2025": 36,
     "2026": 114
   },
-  "updated": "2026-12-20T02:31:32.523390+00:00"
+  "updated": "2026-12-21T02:49:43.137982+00:00"
 }
